@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+  <link rel="stylesheet" href="style.css">
+<head>
+<title>OCR Extraction</title>
+</head>
+
+<body>
+<h1 align = "center"><b>AI-Based Fake Identity and Document Screening</b></h1>
+ 
+<form>
+ 
+<fieldset>
+<legend align = "center">Module 1: OCR Extraction</legend>
+ 
+<label for="doctype">Document Type:</label>
+<select id="doctype">
+<option>Passport</option>
+<option>Visa</option>
+<option>National ID</option>
+<option>Driving License</option>
+<option>Permit</option>
+</select>
+
+<br><br>
+
+<label for="docfile">Upload Document Image:</label>
+<input type="file" id="docfile" accept="image/*">
+
+<br><br>
+
+<h3>PASSPORT DETAILS</h3>
+
+<label for="name">Name:</label>
+<input type="text" id="name">
+
+<br><br>
+
+<label for="ppno">Passport Number:</label>
+<input type="text" id="ppno">
+
+<br><br>
+
+<label for="nationality">Nationality:</label>
+<input type="text" id="nationality">
+
+<br><br>
+
+<label for="dob">Date of Birth:</label>
+<input type="date" id="dob">
+
+<br><br>
+
+<label for="expiry">Date of Expiry:</label>
+<input type="date" id="expiry">
+
+<br><br>
+
+<label>Gender:</label>
+<input type="radio" name="gender" id="male" value="male">
+<label for="male">Male</label>
+<input type="radio" name="gender" id="female" value="female">
+<label for="female">Female</label>
+
+<br><br>
+
+<h3>VISA DETAILS</h3>
+
+<label for="visano">Visa Number:</label>
+<input type="text" id="visano">
+
+<br><br>
+
+<label for="visatype">Visa Type:</label>
+<select id="visatype">
+<option>Tourist</option>
+<option>Business</option>
+<option>Student</option>
+<option>Work</option>
+<option>Transit</option>
+</select>
+
+<br><br>
+
+<label for="entry">Entry Valid Until:</label>
+<input type="date" id="entry">
+
+<br><br>
+ 
+<label for="stay">Stay Duration (days):</label>
+<input type="number" id="stay">
+
+<br><br>
+
+<button type="button" onclick="extractDetails()">Extract Details</button>
+
+<button type="reset">Clear</button>
+
+</fieldset>
+
+</form>
+
+<script>
+function extractDetails() {
+document.getElementById("name").value = "SHARMA ANITA";
+document.getElementById("ppno").value = "K1234567";
+document.getElementById("nationality").value = "INDIAN";
+document.getElementById("dob").value = "1992-04-18";
+document.getElementById("expiry").value = "2031-09-30";
+document.getElementById("female").checked = true;
+document.getElementById("visano").value = "V98765432";
+document.getElementById("visatype").value = "Tourist";
+document.getElementById("entry").value = "2027-03-31";
+document.getElementById("stay").value = "30";
+}
+</script>
+
+</body>
+
+</html>
